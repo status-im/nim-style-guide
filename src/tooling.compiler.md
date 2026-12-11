@@ -13,6 +13,7 @@ A `config.nims` snippet which can be copy/pasted follows; it converts certain co
 switch("warningAsError", "BareExcept:on")
 switch("warningAsError", "CaseTransition:on")
 switch("warningAsError", "CStringConv:on")
+switch("warningAsError", "Deprecated:on")
 switch("warningAsError", "ImplicitDefaultValue:on")
 switch("warningAsError", "LongLiterals:on")
 switch("warningAsError", "ResultShadowed:on")
