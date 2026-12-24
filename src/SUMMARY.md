@@ -5,6 +5,7 @@
 - [Formatting](formatting.md)
   - [Style](formatting.style.md)
   - [Naming](formatting.naming.md)
+  - [Comments](formatting.comments.md)
 - [Language](language.md)
   - [Import/Export](language.import.md)
   - [Macros](language.macros.md)
